@@ -1,0 +1,20 @@
+{
+  "name": "transforms3d",
+  "package": "transforms3d",
+  "version": "1.0.0",
+  "title": "مكتبة transforms3d — مكتبة transforms3d للغة APL للغة APL",
+  "description": "مكتبة transforms3d للغة APL. كلمات عربية للغة APL تلف حزمة transforms3d.",
+  "entry": "transforms3d_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "transforms3d"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "transforms3d"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-transforms3d"
+}
