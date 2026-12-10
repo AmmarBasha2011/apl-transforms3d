@@ -3,7 +3,7 @@
  "package": "transforms3d",
  "version": "1.0.0",
  "title": "مكتبة transforms3d للغة APL",
- "description": "مكتبة transforms3d للغة APL. كلمات عربية للغة APL تلف حزمة transforms3d.",
+ "description": "تحويلات الإحداثيات ثلاثية الأبعاد بأسماء عربية: المحاور والزوايا.",
  "entry": "transforms3d_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
